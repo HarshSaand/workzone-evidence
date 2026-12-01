@@ -1,0 +1,13 @@
+model: yolo11n.pt
+epochs: 10
+imgsz: 640
+batch: 16
+device: mps
+workers: 4
+patience: 4
+seed: 26
+deterministic: true
+close_mosaic: 5
+project: runs
+name: roadwork-yolo11n
+

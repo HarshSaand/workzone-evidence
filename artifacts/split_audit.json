@@ -1,0 +1,31 @@
+{
+  "train_images": 5318,
+  "validation_images": 2098,
+  "exact_cross_split_duplicate_hashes": 0,
+  "train_video_ids": 259,
+  "validation_video_ids": 262,
+  "shared_video_ids": 194,
+  "shared_video_id_examples": [
+    "01e321fc22a24909b03bf1b2df70d7ad",
+    "032bee7c11054832906b1eae93ebccb1",
+    "04f054ab9f5245ccbdd8fc8d22532dd1",
+    "06c09ac150e14f1b8f1a6018800c8090",
+    "06c45de03d5d42e19f533bf9f87066df",
+    "07fc369382774eaa85d9886bb2fccf7a",
+    "0873632ec728436da0ddbdb2a65dcc0c",
+    "0c4546cc6da148879acc10cc245494d1",
+    "0caf9e161db54cceb0f47a584d7fc139",
+    "0dcb23fcd9c643bc9b41ec533abf0959",
+    "0efc638c166b4d05b3e6b50f9115ac38",
+    "1093b531d3ca4c4890e606e554d8a160",
+    "10d523eca13747e58916fb07e9ea8408",
+    "1313e092c4d94bdf8349c99f763354b4",
+    "1338eb5829f44445b966d56add63feb9",
+    "13437f9fa3434739b486da93ee310594",
+    "14ab4d49b2b14f53830c34bf3290c92f",
+    "14d98d8b366d418c92c11c2a0fa33911",
+    "151838e947064b3ca7f27071a7207d92",
+    "15226d37fb55485cbc7e184b01b6359f"
+  ],
+  "interpretation": "The official GPS split is not described as sequence-independent. Shared source videos are reported rather than hidden."
+}

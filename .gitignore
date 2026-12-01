@@ -1,0 +1,10 @@
+.venv/
+data/
+runs/
+artifacts/*.onnx
+artifacts/*.pt
+__pycache__/
+.DS_Store
+.pytest_cache/
+yolo11n.pt
+

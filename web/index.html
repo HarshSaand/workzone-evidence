@@ -1,0 +1,103 @@
+<!doctype html>
+<!--
+THESIS: Treat model output as evidence to inspect, not a claim of road readiness. Refuse the glossy autonomy-product landing page.
+OWN-WORLD: Asphalt charcoal, survey-paper grey and one roadwork orange. Wide documentary images, compact measurements and 12-16px radii.
+STORY: See the task, read the held-out result, inspect successful and weak predictions, then understand the boundary of the study.
+FIRST VIEWPORT: Left-aligned question and one direct action beside a real held-out prediction at road-scene scale.
+FORM: Evidence-led engineering study. Static, responsive and grounded in generated artifacts.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A compact detector evaluated on the official ROADWork GPS-separated split." />
+    <title>Workzone Evidence</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="#main">Workzone Evidence</a>
+      <nav aria-label="Primary navigation">
+        <a href="#try-it">Try it</a>
+        <a href="#results">Results</a>
+        <a href="#examples">Examples</a>
+        <a href="#limits">Limits</a>
+        <a href="https://github.com/HarshSaand/workzone-evidence">Code</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="kicker">ROADWork object detection study</p>
+          <h1>What does a small detector miss in a work zone?</h1>
+          <p class="lead">A GPS-separated validation study with 17 annotation labels, with the failures kept visible.</p>
+          <a class="primary-action" href="#examples">Inspect predictions</a>
+        </div>
+        <figure class="hero-visual">
+          <img id="hero-image" src="public/examples/prediction-01.jpg" alt="Held-out road-work image with model detections" width="1920" height="1080" />
+          <figcaption>One image from the official GPS-separated validation split.</figcaption>
+        </figure>
+      </section>
+
+      <section id="try-it" class="try-it" aria-labelledby="try-title">
+        <div class="try-copy">
+          <h2 id="try-title">Run the model in your browser</h2>
+          <p>Select a road image. The exported model runs on this device; the file is not uploaded.</p>
+          <label for="image-input">Road image</label>
+          <input id="image-input" type="file" accept="image/jpeg,image/png,image/webp" />
+          <p id="inference-status" role="status">The model loads after you select an image.</p>
+        </div>
+        <div class="canvas-shell">
+          <canvas id="inference-canvas" width="960" height="540" aria-label="Selected image with predicted work-zone object boxes"></canvas>
+          <p id="empty-canvas">Your image and detections will appear here.</p>
+        </div>
+        <div id="detection-summary" class="detection-summary" aria-live="polite" hidden>
+          <h3>Detected objects</h3>
+          <ul id="detection-list"></ul>
+        </div>
+      </section>
+
+      <section id="results" class="results" aria-labelledby="results-title">
+        <h2 id="results-title">Held-out results</h2>
+        <p class="section-intro">Measured on 2,098 images kept at least 100 metres from the training set. This validation split was also used to select the saved checkpoint, so it is not an untouched test set.</p>
+        <div class="metric-grid" aria-live="polite">
+          <article><strong id="map5095">Loading</strong><span>mAP50-95</span></article>
+          <article><strong id="map50">Loading</strong><span>mAP50</span></article>
+          <article><strong id="precision">Loading</strong><span>mean precision</span></article>
+          <article><strong id="recall">Loading</strong><span>mean recall</span></article>
+        </div>
+        <p id="result-error" class="error" hidden>Results could not be loaded. Open the repository evidence file instead.</p>
+      </section>
+
+      <section id="examples" class="examples" aria-labelledby="examples-title">
+        <h2 id="examples-title">Predictions, including weak ones</h2>
+        <p class="section-intro">The gallery is sampled from held-out locations. Confidence is model output, not a safety score.</p>
+        <div id="gallery" class="gallery" aria-live="polite"></div>
+        <p id="gallery-error" class="error" hidden>Example predictions could not be loaded.</p>
+      </section>
+
+      <section id="limits" class="limits" aria-labelledby="limits-title">
+        <div>
+          <h2 id="limits-title">What this result does not show</h2>
+          <p>The split separates nearby locations, but the same cities and 194 source-video IDs appear in both sets. It is not a cross-city or sequence-independent test.</p>
+        </div>
+        <ul>
+          <li>No route planning or vehicle control</li>
+          <li>No public-road or production validation</li>
+          <li>No guarantee on unfamiliar signs or rare objects</li>
+          <li>No claim that confidence is calibrated for driving decisions</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built by Harsh Saand using the ROADWork dataset from Carnegie Mellon University.</p>
+      <a href="https://www.cs.cmu.edu/~roadwork/">Dataset and paper</a>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.min.js" crossorigin="anonymous"></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>
+

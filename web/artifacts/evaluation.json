@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-01T08:50:22.079583+00:00",
+  "git_commit": "9b7fab5bdd22bc3a69612e0f69dd10e51c0656ec",
+  "weights": "runs/roadwork-yolo11n2/weights/best.pt",
+  "weights_sha256": "007e18bf6398e63b69f8630335d31a87e87bf97884319f6047e9dc4eb3b7ab5d",
+  "onnx_sha256": "02ba117d87d1337c9d6fed99a30ba6818399cc6ba686a9735d567d1e264f6601",
+  "annotations_archive_sha256": "34d54b0a68648f901ac5f5e095b0e2fa82aa8177e80bb27b28c0f9b92efdde11",
+  "split": "official ROADWork GPS-separated validation split",
+  "device": "mps",
+  "runtime": {
+    "python": "3.12.15",
+    "torch": "2.15.0"
+  },
+  "metrics": {
+    "map_50_95": 0.1899553443459255,
+    "map_50": 0.31866326441043985,
+    "map_75": 0.19385501921608395,
+    "mean_precision": 0.5787460141760425,
+    "mean_recall": 0.308144600271709
+  },
+  "per_class_map_50_95": {
+    "Police Officer": 0.040345145389708605,
+    "Police Vehicle": 0.07725306811741928,
+    "Cone": 0.29222424563885663,
+    "Fence": 0.16997534350518623,
+    "Drum": 0.28923754220341136,
+    "Barricade": 0.15681402156912044,
+    "Barrier": 0.2013821499913516,
+    "Work Vehicle": 0.2419689920922811,
+    "Vertical Panel": 0.24414531004555018,
+    "Tubular Marker": 0.27458039483292895,
+    "Arrow Board": 0.414023992298661,
+    "Bike Lane": 0.24436446401812018,
+    "Work Equipment": 0.017791796410616102,
+    "Worker": 0.1418767314164035,
+    "Other Roadwork Objects": 0.0,
+    "Temporary Traffic Control Message Board": 0.16585632913762313,
+    "Temporary Traffic Control Sign": 0.2574013272134952
+  },
+  "limitations": [
+    "The GPS split is spatially separated but contains cities represented in training.",
+    "These are offline object-detection results, not driving or navigation validation.",
+    "The model can miss small, occluded, rare, or unfamiliar work-zone objects."
+  ]
+}

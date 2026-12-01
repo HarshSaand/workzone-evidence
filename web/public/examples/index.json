@@ -1,0 +1,426 @@
+[
+  {
+    "image": "prediction-01.jpg",
+    "source": "columbus_ed065d9b86d545b2af0042a058e7e907_000000_23970.jpg",
+    "city": "columbus",
+    "detections": [
+      {
+        "label": "Drum",
+        "confidence": 0.9705
+      },
+      {
+        "label": "Drum",
+        "confidence": 0.8833
+      },
+      {
+        "label": "Drum",
+        "confidence": 0.8766
+      },
+      {
+        "label": "Drum",
+        "confidence": 0.8174
+      },
+      {
+        "label": "Fence",
+        "confidence": 0.7224
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.6744
+      },
+      {
+        "label": "Drum",
+        "confidence": 0.531
+      },
+      {
+        "label": "Drum",
+        "confidence": 0.4375
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.3626
+      },
+      {
+        "label": "Drum",
+        "confidence": 0.3156
+      },
+      {
+        "label": "Drum",
+        "confidence": 0.2697
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  },
+  {
+    "image": "prediction-02.jpg",
+    "source": "boston_d7d96e38384140d89a8cb3c42c84dbea_000004_06390.jpg",
+    "city": "boston",
+    "detections": [
+      {
+        "label": "Temporary Traffic Control Sign",
+        "confidence": 0.947
+      },
+      {
+        "label": "Tubular Marker",
+        "confidence": 0.7955
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.6917
+      },
+      {
+        "label": "Tubular Marker",
+        "confidence": 0.669
+      },
+      {
+        "label": "Tubular Marker",
+        "confidence": 0.5713
+      },
+      {
+        "label": "Tubular Marker",
+        "confidence": 0.3741
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.3643
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  },
+  {
+    "image": "prediction-03.jpg",
+    "source": "boston_2dacdcbcc3bf42c28eeb08592fc2c325_000000_13080.jpg",
+    "city": "boston",
+    "detections": [
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.8966
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.7629
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.7493
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.505
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.4887
+      },
+      {
+        "label": "Tubular Marker",
+        "confidence": 0.4218
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  },
+  {
+    "image": "prediction-04.jpg",
+    "source": "jacksonville_372e7ea970d34e0e9451d21a780da598_000000_06000.jpg",
+    "city": "jacksonville",
+    "detections": [
+      {
+        "label": "Cone",
+        "confidence": 0.7826
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.7004
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.6106
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.5679
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.2947
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  },
+  {
+    "image": "prediction-05.jpg",
+    "source": "san_antonio_43beaf3d39a249d5a2e65f0b2c016b7c_000000_12180.jpg",
+    "city": "san_antonio",
+    "detections": [
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.7671
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.404
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.3862
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.2703
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  },
+  {
+    "image": "prediction-06.jpg",
+    "source": "charlotte_9b8c81c8531a47a99db38ac91be9dcdc_000003_16410.jpg",
+    "city": "charlotte",
+    "detections": [
+      {
+        "label": "Worker",
+        "confidence": 0.9067
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.6303
+      },
+      {
+        "label": "Worker",
+        "confidence": 0.3295
+      },
+      {
+        "label": "Worker",
+        "confidence": 0.3194
+      },
+      {
+        "label": "Temporary Traffic Control Sign",
+        "confidence": 0.2887
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  },
+  {
+    "image": "prediction-07.jpg",
+    "source": "pittsburgh_ac7073903cec4d839725cac61b976eb6_000001_00960.jpg",
+    "city": "pittsburgh",
+    "detections": [
+      {
+        "label": "Vertical Panel",
+        "confidence": 0.8981
+      },
+      {
+        "label": "Vertical Panel",
+        "confidence": 0.8403
+      },
+      {
+        "label": "Vertical Panel",
+        "confidence": 0.8239
+      },
+      {
+        "label": "Vertical Panel",
+        "confidence": 0.7647
+      },
+      {
+        "label": "Temporary Traffic Control Sign",
+        "confidence": 0.6985
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.6573
+      },
+      {
+        "label": "Vertical Panel",
+        "confidence": 0.5875
+      },
+      {
+        "label": "Barrier",
+        "confidence": 0.5329
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.4848
+      },
+      {
+        "label": "Vertical Panel",
+        "confidence": 0.4704
+      },
+      {
+        "label": "Vertical Panel",
+        "confidence": 0.2802
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  },
+  {
+    "image": "prediction-08.jpg",
+    "source": "pittsburgh_37d14e2f6c77464dbc10c7fb83a17a2d_000001_10080.jpg",
+    "city": "pittsburgh",
+    "detections": [
+      {
+        "label": "Cone",
+        "confidence": 0.9277
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.6364
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.5855
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.567
+      },
+      {
+        "label": "Temporary Traffic Control Sign",
+        "confidence": 0.3778
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.3442
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.3225
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.3191
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  },
+  {
+    "image": "prediction-09.jpg",
+    "source": "los_angeles_91d4c6df4ada42ae97d8afdaba4a2a88_000000_18720.jpg",
+    "city": "los_angeles",
+    "detections": [
+      {
+        "label": "Cone",
+        "confidence": 0.7986
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.5463
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.4636
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.4397
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.342
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  },
+  {
+    "image": "prediction-10.jpg",
+    "source": "san_francisco_7dd719a023a342359327c0d5cf6a3615_000003_11460.jpg",
+    "city": "san_francisco",
+    "detections": [
+      {
+        "label": "Fence",
+        "confidence": 0.8083
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.6852
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.6017
+      },
+      {
+        "label": "Barrier",
+        "confidence": 0.59
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.5792
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.2874
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  },
+  {
+    "image": "prediction-11.jpg",
+    "source": "detroit_726bfa3b766e4780911abc0773cd7c98_000003_13860.jpg",
+    "city": "detroit",
+    "detections": [
+      {
+        "label": "Cone",
+        "confidence": 0.7907
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.7114
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.6845
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.6721
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.6267
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.6251
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.5551
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  },
+  {
+    "image": "prediction-12.jpg",
+    "source": "denver_ebad84687fa141e2abe66a65753da0ac_000002_14640.jpg",
+    "city": "denver",
+    "detections": [
+      {
+        "label": "Arrow Board",
+        "confidence": 0.9938
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.8334
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.5236
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.4628
+      },
+      {
+        "label": "Work Vehicle",
+        "confidence": 0.3937
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.3037
+      },
+      {
+        "label": "Cone",
+        "confidence": 0.3002
+      }
+    ],
+    "license": "ROADWork dataset, ODC-By 1.0"
+  }
+]
